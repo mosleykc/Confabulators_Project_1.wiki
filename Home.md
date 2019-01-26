@@ -1,1 +1,2 @@
-Welcome to the Confabulators_Project_1 wiki!
+# Welcome to the Confabulators project wiki!
+
